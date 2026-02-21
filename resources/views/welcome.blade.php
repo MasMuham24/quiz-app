@@ -42,7 +42,7 @@
                         <x-slot:action class="bg-secondary text-white">
                             Score: -
                         </x-slot>
-                        
+
                         {{-- <x-slot:action class="border-start border-bottom">
                             <div class="hstack gap-2">
                                 <button class="btn btn-primary">Foo</button>
